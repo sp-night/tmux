@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="462" viewBox="0 0 840 462" role="img" aria-label="Tmux themed with SP Night Garoa">
+  <style>.mono { font: 15px ui-monospace, 'JetBrains Mono', 'Fira Code', Menlo, monospace; }</style>
+  <rect width="840" height="462" rx="12" fill="#1c1e20"/>
+  <rect x="0.5" y="0.5" width="839" height="461" rx="11.5" fill="none" stroke="#414346"/>
+  <path d="M0 12a12 12 0 0 1 12-12h816a12 12 0 0 1 12 12v24H0z" fill="#26282a"/>
+  <line x1="0" y1="36.5" x2="840" y2="36.5" stroke="#414346"/>
+  <text x="14" y="23" class="mono" fill="#e3a068" font-weight="bold">tmux</text>
+  <text x="26" y="66" xml:space="preserve" class="mono"><tspan fill="#e3a068"> ~/sp-night </tspan><tspan fill="#7993cb">❯ </tspan><tspan fill="#c7cdd6">go test ./...   </tspan><tspan fill="#e3a068">│</tspan><tspan fill="#e3a068"> ~/sp-night </tspan><tspan fill="#7993cb">❯ </tspan><tspan fill="#c7cdd6">spn check</tspan></text>
+  <text x="26" y="92" xml:space="preserve" class="mono"><tspan fill="#9acaa2"> ok  </tspan><tspan fill="#c7cdd6">internal/audit           </tspan><tspan fill="#e3a068">│</tspan><tspan fill="#c7cdd6"> noite    </tspan><tspan fill="#9acaa2">ok</tspan></text>
+  <text x="26" y="118" xml:space="preserve" class="mono"><tspan fill="#9acaa2"> ok  </tspan><tspan fill="#c7cdd6">internal/render          </tspan><tspan fill="#e3a068">│</tspan><tspan fill="#c7cdd6"> garoa    </tspan><tspan fill="#9acaa2">ok</tspan></text>
+  <text x="26" y="144" xml:space="preserve" class="mono"><tspan fill="#9acaa2"> ok  </tspan><tspan fill="#c7cdd6">registry                 </tspan><tspan fill="#e3a068">│</tspan><tspan fill="#c7cdd6"> jaragua  </tspan><tspan fill="#9acaa2">ok</tspan></text>
+  <rect x="0" y="342" width="840" height="26" fill="#26282a"/>
+  <line x1="0" y1="342.5" x2="840" y2="342.5" stroke="#414346"/>
+  <text x="14" y="360" xml:space="preserve" class="mono"><tspan fill="#e3a068" font-weight="bold"> sp-night </tspan><tspan fill="#8d949f"> 1:edit </tspan><tspan fill="#e3a068" font-weight="bold"> 2:test </tspan><tspan fill="#7993cb"> 3:logs </tspan></text>
+  <text x="826" y="360" text-anchor="end" xml:space="preserve" class="mono"><tspan fill="#8d949f">22:14 </tspan></text>
+  <text x="26" y="384" class="mono" fill="#767d88" font-size="12">the roles behind the styles</text>
+  <rect x="26.0" y="396" width="93.3" height="26" rx="4" fill="#26282a"/>
+  <rect x="125.3" y="396" width="93.3" height="26" rx="4" fill="#151719"/>
+  <rect x="224.5" y="396" width="93.3" height="26" rx="4" fill="#313436"/>
+  <rect x="323.8" y="396" width="93.3" height="26" rx="4" fill="#414346"/>
+  <rect x="423.0" y="396" width="93.3" height="26" rx="4" fill="#e3a068"/>
+  <rect x="522.3" y="396" width="93.3" height="26" rx="4" fill="#e7cb8a"/>
+  <rect x="621.5" y="396" width="93.3" height="26" rx="4" fill="#7993cb"/>
+  <rect x="720.8" y="396" width="93.3" height="26" rx="4" fill="#e7cb8a"/>
+</svg>
