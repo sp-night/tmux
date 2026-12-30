@@ -1,0 +1,53 @@
+---
+spn:
+  version: "1.5.0"
+  matrix: [flavor]
+  filename: "themes/sp_night_{{ .Flavor }}.conf"
+---
+# SP Night — {{ .FlavorLabel }}
+# {{ .FlavorDesc }}
+#
+# Generated from the SP Night palette — do not edit by hand.
+# {{ .Repo }}
+#
+# install: {{ .Install }}
+# enable:  {{ .Activate }}   (at the end of tmux.conf)
+#
+# Styles only. -q skips an option this version of tmux does not have.
+
+# The status line.
+set -gq status-style "fg={{ .R.ui.fg_dim }},bg={{ .R.ui.panel }}"
+set -gq status-left-style "fg={{ .R.ui.accent }},bold"
+set -gq status-right-style "fg={{ .R.ui.fg_dim }}"
+
+# Windows. Activity is information and a bell is a warning; neither is an error.
+set -gq window-status-style "fg={{ .R.ui.fg_dim }}"
+set -gq window-status-current-style "fg={{ .R.ui.accent }},bold"
+set -gq window-status-last-style "fg={{ .R.ui.fg }}"
+set -gq window-status-activity-style "fg={{ .R.diagnostic.info }}"
+set -gq window-status-bell-style "fg={{ .R.diagnostic.warn }},bold"
+
+# Panes.
+set -gq pane-border-style "fg={{ .R.ui.border }}"
+set -gq pane-active-border-style "fg={{ .R.ui.border_active }}"
+set -gq display-panes-colour "{{ .R.ui.fg_muted }}"
+set -gq display-panes-active-colour "{{ .R.ui.accent }}"
+
+# Copy mode and its search. mode-style also marks the current row of choose-tree.
+set -gq mode-style "fg={{ .R.ui.fg_bright }},bg={{ .R.ui.selection }}"
+set -gq copy-mode-match-style "fg={{ .R.ui.on_accent }},bg={{ .R.ui.match }}"
+set -gq copy-mode-current-match-style "fg={{ .R.ui.on_accent }},bg={{ .R.ui.accent }}"
+set -gq copy-mode-mark-style "fg={{ .R.ui.on_accent }},bg={{ .R.ui.accent_alt }}"
+
+# The prompt, and the prompt in vi command mode.
+set -gq message-style "fg={{ .R.ui.fg_bright }},bg={{ .R.ui.panel }}"
+set -gq message-command-style "fg={{ .R.ui.accent_alt }},bg={{ .R.ui.panel }}"
+
+# Menus and popups float, so they drop to the deepest surface.
+set -gq menu-style "fg={{ .R.ui.fg }},bg={{ .R.ui.float }}"
+set -gq menu-selected-style "fg={{ .R.ui.fg_bright }},bg={{ .R.ui.selection }}"
+set -gq menu-border-style "fg={{ .R.ui.border }},bg={{ .R.ui.float }}"
+set -gq popup-style "fg={{ .R.ui.fg }},bg={{ .R.ui.float }}"
+set -gq popup-border-style "fg={{ .R.ui.border }},bg={{ .R.ui.float }}"
+
+set -gq clock-mode-colour "{{ .R.ui.accent }}"
